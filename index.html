@@ -15,8 +15,8 @@
 const PIPE=[['briefing','Briefing','#8b5cf6'],['pauta','Pauta','#ec4899'],['copy','Copy','#2563eb'],['design','Design','#7c3aed'],['video','Vídeo','#f59e0b'],['revisao','Revisão interna','#d97706'],['cliente','Cliente','#0ea5e9'],['alteracao','Alteração','#dc2626'],['agendado','Agendado','#16a34a'],['publicado','Publicado','#059669']];
 const FOLDERS=['Logos','Fotos','Vídeos','Artes','PDFs','Contratos','Briefing','Referências'];
 const seed={users:[{id:'u1',name:'Guilherme Moraes',email:'admin@starthub.com',pass:'123456',role:'CEO',avatar:'GM'},{id:'u2',name:'Mirely',email:'mirely@starthub.com',pass:'123456',role:'Colaborador',avatar:'MI'},{id:'u3',name:'Bianka',email:'bianka@starthub.com',pass:'123456',role:'Colaborador',avatar:'BI'},{id:'u4',name:'Isabella Scaldelai',email:'isabella@starthub.com',pass:'123456',role:'Colaborador',avatar:'IS'}],clients:[],tasks:[],messages:[{u:'Sistema StartHub',t:'Bem-vindo ao StartHub OS. Cadastre sua equipe, seus clientes e comece a organizar a produção.',time:'Agora'}],autos:[{id:'a1',title:'Tarefa vencendo amanhã',trigger:'Prazo em 24h',action:'Avisar responsável no dashboard',on:true},{id:'a2',title:'Cliente pediu alteração',trigger:'Status Alteração',action:'Priorizar card e avisar gestor',on:true}],settings:{name:'StartHub OS'}};
-const SUPABASE_URL='https://tzkzssfcwomfioccutcd.supabase.co';
-const SUPABASE_KEY='sb_publishable_6Cu4nn_E7SqIhvtaw1h0yQ_0uCtbP2i';
+const SUPABASE_URL='https://akvrorgzwtrgzsfggmpx.supabase.co';
+const SUPABASE_KEY='sb_publishable_hTMMAgbl3P_6PAymxUDJQQ_MVNhTi3T';
 const STATE_KEY='main';
 let data=null;let user=null;let view='dashboard';let selectedClient=null;let selectedFolder='Logos';let selectedTask=null;const $=s=>document.querySelector(s);const uid=p=>p+Math.random().toString(36).slice(2,9);
 async function dbRequest(path,opts={}){
